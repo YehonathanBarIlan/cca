@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Expenditures</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 2em; }
+        .expenditure { border-bottom: 1px solid #ccc; padding: 0.5em 0; }
+        .date { font-weight: bold; }
+        .merchant { margin-left: 1em; }
+        .amount { color: #007bff; text-align: right; margin-left: 1em; }
+        #expenditures-placeholder { margin: 0 auto; }
+        h1 { text-align: center; }
+        .expenditure.alt { background: #f7f7f7; }
+        /* Only apply percent widths if parent has select-family-container */
+        .expenditure{max-width: 450px; }
+        .select-family-container {  max-width: 750px; }
+        .select-family-container .merchant { width: 40%; min-width: 0; }
+        .select-family-container .amount { width: 25%; min-width: 0; }
+        .select-family-container .family-dropdown { width: 35%; min-width: 0; }
+    </style>
+</head>
+<body>
+    <h1>Expenditures</h1>
+    <div id="expenditures-placeholder">
+        {{EXPENDITURES}}
+    </div>
+</body>
+</html>

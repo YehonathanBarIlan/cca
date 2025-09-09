@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Expenditure Families</title>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; }
+        h1 { text-align: center; }
+        .family-container { margin-bottom: 20px; border: 1px solid #ccc; border-radius: 8px; padding: 10px; }
+        .family-header { cursor: pointer; background: #f0f0f0; padding: 8px; border-radius: 6px; display: flex; justify-content: space-between; }
+        .family-members { display: none; margin-top: 10px; }
+        .family-members.active { display: block; }
+        .member-row { display: flex; justify-content: space-between; padding: 4px 0; border-bottom: 1px solid #eee; }
+        .member-row:last-child { border-bottom: none; }
+        .misc-container { margin-top: 30px; }
+    </style>
+</head>
+<body>
+    <h1>Expenditure Families</h1>
+    <div id="families-list"></div>
+    <div class="misc-container">
+        <h2>שונות</h2>
+        <div id="misc-list"></div>
+    </div>
+    <script>
+        document.addEventListener('click', function(e) {
+            if (e.target.classList.contains('family-header')) {
+                const membersDiv = e.target.nextElementSibling;
+                membersDiv.classList.toggle('active');
+            }
+        });
+    </script>
+</body>
+</html>
+

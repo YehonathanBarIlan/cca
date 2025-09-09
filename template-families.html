@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Expenditure Families</title>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 400px; margin: 40px auto; }
+        h1 { text-align: center; }
+        ul { padding: 0; }
+        li { list-style: none; margin: 8px 0; padding: 8px; background: #f5f5f5; border-radius: 4px; }
+        form { margin-top: 24px; display: flex; flex-direction: column; gap: 8px; }
+        input[type="text"] { padding: 6px; border: 1px solid #ccc; border-radius: 3px; }
+        button { padding: 8px; background: #007bff; color: #fff; border: none; border-radius: 3px; cursor: pointer; }
+        button:hover { background: #0056b3; }
+    </style>
+</head>
+<body>
+    <h1>Expenditure Families</h1>
+    <ul id="families-list">
+        {{familiesList}}
+    </ul>
+    <form method="POST" action="/families">
+        <input type="text" name="familyName" placeholder="New family name" required />
+        <button type="submit">Add Family</button>
+    </form>
+</body>
+</html>
+
